@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build output (Netlify builds from source)
+dist/
+
+# Environment variables
+.env
+.env.*
+.envrc
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# macOS
+.DS_Store
+
+# Local Netlify folder
+.netlify
+
+# Logs
+*.log
+
+# Zip archives
+*.zip
